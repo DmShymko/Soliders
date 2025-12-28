@@ -4,38 +4,25 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1288fecd-2dd9-4d22-81d1-3a4fb372f5c3" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/PyGame_1.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/fonts/Roboto_SemiCondensed-SemiBold.ttf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/backgrounds/Untitled.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/backgrounds/background.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/backgrounds/city1/11.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/backgrounds/origbig.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/Full-Social.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/r_step1.jpeg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk0.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk2.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk3.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk4.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk5.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk6.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk7.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk0.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk2.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk3.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk4.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk5.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk6.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk7.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/images/gameIcon.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/sounds/fight-for-the-future-1.mp3" afterDir="false" />
+    <list default="true" id="1288fecd-2dd9-4d22-81d1-3a4fb372f5c3" name="Changes" comment="Init game Soliders">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk0.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk1.png" beforeDir="false" afterPath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk1.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk2.png" beforeDir="false" afterPath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk2.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk6.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/images/characters/solider1/left/lwalk7.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk0.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk1.png" beforeDir="false" afterPath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk1.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk2.png" beforeDir="false" afterPath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk2.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk6.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/images/characters/solider1/right/rwalk7.png" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -52,9 +39,24 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 0
-}]]></component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;DmShymko&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/DmShymko/Soliders&quot;,
+    &quot;accountId&quot;: &quot;2dd7f889-ed4a-41a9-8d26-1a4742e65e38&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/main.py" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
   <component name="ProjectId" id="35WFzilRbCcmygiRsl4k3ej646R" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -63,31 +65,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1": "true",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "master",
-    "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "/home/dsh/PycharmProjects/PyGame_1/resources/musics",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/dsh/PycharmProjects/PyGame_1/resources/images/characters/solider1/left&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;vcs.Git&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
-      "TEXT"
+  &quot;keyToStringList&quot;: {
+    &quot;com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File&quot;: [
+      &quot;TEXT&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$/resources/musics" />
       <recent name="$PROJECT_DIR$/resources/images/characters/solider1/left" />
       <recent name="$PROJECT_DIR$/resources/images/characters/solider1/right" />
+      <recent name="$PROJECT_DIR$/resources/musics" />
       <recent name="$PROJECT_DIR$/resources" />
       <recent name="$PROJECT_DIR$/resources/images" />
     </key>
@@ -139,6 +142,19 @@
       <option name="presentableId" value="Default" />
       <updated>1763218184203</updated>
     </task>
+    <task id="LOCAL-00001" summary="Init game Soliders">
+      <option name="closed" value="true" />
+      <created>1763372637378</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1763372637378</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Init game Soliders" />
+    <option name="LAST_COMMIT_MESSAGE" value="Init game Soliders" />
   </component>
 </project>
